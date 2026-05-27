@@ -1,0 +1,64 @@
+.users-container {
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.profile-info-users{
+    background: #4CAF50;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+}
+ 
+.info-row-users{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;    
+}
+.info-row-users:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+}
+.info-label-users {
+    font-weight: 600;
+    color: #495057;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+ 
+.info-value-users {
+    font-weight: 500;
+    color: #212529;
+    font-size: 16px;
+}
+
+.Title-users {
+    text-align: center;
+    color: black;
+    font-size: 64px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+.back-button-users {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 15px;
+}
+
+.back-button-users:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}

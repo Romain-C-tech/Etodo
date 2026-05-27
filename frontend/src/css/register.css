@@ -1,0 +1,98 @@
+/* ============================= */
+/*       GLOBAL STYLES           */
+/* ============================= */
+body {
+    background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; 
+    overflow-x: hidden;
+}
+
+/* ============================= */
+/*            APP                */
+/* ============================= */
+.App {
+    height: 100vh; 
+    flex-direction: column; 
+}
+
+/* ============================= */
+/*          TITLES & PATTERN       */
+/* ============================= */
+.pattern-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+    z-index: -1;
+    overflow: hidden;
+}
+
+/* ============================== */
+/*         CONTENT & AUTH         */
+/* ============================== */
+.content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+}
+
+.register-box {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+.register-box input {
+    display: block;
+    width: 200px;
+    padding: 10px;
+    margin: 5px auto;
+    border: none;
+    border-radius: 8px;
+}
+
+.register-box button{
+    background: white;
+    color: #ff6b35;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    margin: 2px;
+    border-radius: 20px;
+}
+
+/* ============================= */
+/*           FOOTER              */
+/* ============================= */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.Credits {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    color: white;
+    margin-top: 70px;
+}
